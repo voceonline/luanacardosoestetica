@@ -1,0 +1,1620 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica de Estética Luana Cardoso | Extremoz - RN</title>
+  <meta name="description" content="Clínica de Estética Luana Cardoso em Extremoz - RN. Microagulhamento, Estética Corporal, Harmonização e Procedimentos Faciais, Depilação a Laser e Beleza Capilar. Nota 5,0 no Google." />
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Lilás/Ouro Rosa) & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            lilac: {
+              deep: '#563575',
+              primary: '#6B468E',
+              medium: '#7E57A6',
+              soft: '#F4EEF9',
+              border: '#E5D8F2',
+            },
+            rosebrand: {
+              deep: '#A83B68',
+              primary: '#C24D7D',
+              medium: '#D65D8F',
+              soft: '#FDF4F8',
+              blush: '#FDF8FA',
+            },
+            rosegold: {
+              dark: '#9E5560',
+              primary: '#B76E79',
+              light: '#D49A9A',
+              champagne: '#E6B8B7',
+              tint: '#F9ECEE',
+            },
+            plum: {
+              text: '#3B2E4A',
+              muted: '#655675',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       IDENTIDADE VISUAL: OURO ROSA, BRANCO PURO E TIPOGRAFIA LILÁS & ROSA
+       ========================================================================== */
+    :root {
+      --bg-white: #FFFFFF;
+      --bg-pearl: #FDF8FA;
+      --rose-gold-primary: #B76E79;
+      --rose-gold-light: #D49A9A;
+      --rose-gold-champagne: #E6B8B7;
+      --rose-gold-gradient: linear-gradient(135deg, #B76E79 0%, #E5B2B8 50%, #A85D68 100%);
+      --rose-gold-soft-gradient: linear-gradient(135deg, rgba(183, 110, 121, 0.14) 0%, rgba(230, 184, 183, 0.24) 50%, rgba(126, 87, 166, 0.12) 100%);
+      --lilac-title: #6B468E;
+      --lilac-accent: #7E57A6;
+      --rose-accent: #C24D7D;
+      --rose-bright: #D65D8F;
+      --text-plum: #3B2E4A;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-white);
+      color: var(--text-plum);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Tipografia Lilás e Rosa */
+    .title-lilac {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: var(--lilac-title);
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle-rose {
+      color: var(--rose-accent);
+      font-weight: 600;
+    }
+
+    /* Gradientes e Bordas Metálicas Ouro Rosa */
+    .btn-rosegold {
+      background: var(--rose-gold-gradient);
+      color: #FFFFFF;
+      box-shadow: 0 10px 25px -5px rgba(183, 110, 121, 0.42);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    }
+
+    .btn-rosegold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px -4px rgba(183, 110, 121, 0.55);
+      filter: brightness(1.03);
+    }
+
+    .btn-lilac-outline {
+      background: #FFFFFF;
+      color: var(--lilac-title);
+      border: 1.5px solid var(--rose-gold-light);
+      transition: all 0.25s ease;
+    }
+
+    .btn-lilac-outline:hover {
+      background: #FDF8FA;
+      border-color: var(--rose-gold-primary);
+      color: var(--rose-accent);
+      transform: translateY(-2px);
+    }
+
+    .border-rosegold {
+      border: 1px solid rgba(183, 110, 121, 0.32);
+    }
+
+    .border-rosegold-strong {
+      border: 1.5px solid #D49A9A;
+    }
+
+    .rosegold-divider {
+      height: 2px;
+      width: 72px;
+      background: var(--rose-gold-gradient);
+      border-radius: 999px;
+    }
+
+    .card-elevated {
+      background: #FFFFFF;
+      border: 1px solid rgba(183, 110, 121, 0.26);
+      box-shadow: 0 12px 35px -10px rgba(107, 70, 142, 0.08), 0 4px 14px -4px rgba(183, 110, 121, 0.10);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .card-elevated:hover {
+      transform: translateY(-4px);
+      border-color: #B76E79;
+      box-shadow: 0 20px 42px -12px rgba(107, 70, 142, 0.14), 0 8px 20px -6px rgba(183, 110, 121, 0.18);
+    }
+
+    /* Quadro de Fallback Elegante quando o arquivo ainda não foi colocado na pasta */
+    .photo-placeholder-frame {
+      background: linear-gradient(145deg, #FFFFFF 0%, #FDF4F8 52%, #F4EEF9 100%);
+      border: 1.5px dashed #D49A9A;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem;
+      width: 100%;
+      height: 100%;
+      cursor: pointer;
+      transition: background 0.25s ease;
+    }
+
+    .photo-placeholder-frame:hover {
+      background: linear-gradient(145deg, #FFFDFD 0%, #FAEBF2 52%, #EFE5F7 100%);
+    }
+
+    /* Animação suave para Toast e Modais */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-modal {
+      animation: fadeSlideUp 0.28s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-white text-plum-text antialiased selection:bg-rosegold-tint selection:text-lilac-deep">
+
+  <!-- ========================================================================
+       BARRA SUPERIOR DE INFORMAÇÕES RÁPIDAS (HORÁRIO, LOCAL E INSTAGRAM)
+       ======================================================================== -->
+  <div class="bg-rosebrand-blush border-b border-rosegold/20 text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-plum-muted">
+      <div class="flex items-center gap-4 flex-wrap">
+        <span class="inline-flex items-center gap-1.5 font-medium text-rosebrand-primary">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          Aberto · Fecha às 18:00
+        </span>
+        <span class="hidden md:inline text-rosegold-light">•</span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-lilac-primary font-medium">
+          <svg class="w-3.5 h-3.5 text-rosegold-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Conjunto El Shaday, Extremoz - RN
+        </span>
+      </div>
+      <div class="flex items-center gap-4 ml-auto sm:ml-0">
+        <a href="https://www.instagram.com/clinicaluanacardosoestetica/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-rosebrand-primary hover:text-lilac-primary font-medium transition-colors">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @clinicaluanacardosoestetica
+        </a>
+        <button type="button" onclick="openPhotoLoaderModal()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white border border-rosegold-light text-lilac-primary hover:bg-rosegold-tint text-[11px] font-semibold transition-colors" title="Pré-visualizar suas fotos reais diretamente na página">
+          <svg class="w-3 h-3 text-rosegold-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          Carregar Fotos
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       HEADER / NAVEGAÇÃO PRINCIPAL
+       ======================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-rosegold/25 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Marca / Monograma Ouro Rosa & Lilás -->
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl flex items-center justify-center text-white font-serif font-bold text-xl shadow-md" style="background: linear-gradient(135deg, #B76E79 0%, #E5B2B8 55%, #7E57A6 100%);">
+          LC
+        </div>
+        <div>
+          <span class="block font-serif text-xl sm:text-2xl font-bold text-lilac-primary leading-none group-hover:text-rosebrand-primary transition-colors">
+            Luana Cardoso
+          </span>
+          <span class="block text-[11px] uppercase tracking-[0.22em] text-rosebrand-primary font-semibold mt-1">
+            Clínica de Estética
+          </span>
+        </div>
+      </a>
+
+      <!-- Links Desktop -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold">
+        <a href="#inicio" class="text-lilac-primary hover:text-rosebrand-primary transition-colors">Início</a>
+        <a href="#servicos" class="text-lilac-primary hover:text-rosebrand-primary transition-colors">Serviços em Destaque</a>
+        <a href="#sobre" class="text-lilac-primary hover:text-rosebrand-primary transition-colors">Sobre Luana Cardoso</a>
+        <a href="#avaliacoes" class="text-lilac-primary hover:text-rosebrand-primary transition-colors">Avaliações 5,0★</a>
+        <a href="#agendamento" class="text-lilac-primary hover:text-rosebrand-primary transition-colors">Agendamento</a>
+        <a href="#localizacao" class="text-lilac-primary hover:text-rosebrand-primary transition-colors">Localização</a>
+      </nav>
+
+      <!-- Ações Header -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold px-5 py-2.5 rounded-full text-sm font-semibold inline-flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          Agendar Online
+        </a>
+      </div>
+
+      <!-- Botão Menu Mobile -->
+      <button id="mobileMenuBtn" type="button" aria-label="Abrir Menu" class="lg:hidden p-2.5 rounded-xl border border-rosegold-light text-lilac-primary hover:bg-rosebrand-soft">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-rosegold/25 px-6 py-5 space-y-3 shadow-lg">
+      <a href="#inicio" class="block py-2 text-lilac-primary font-semibold hover:text-rosebrand-primary">Início</a>
+      <a href="#servicos" class="block py-2 text-lilac-primary font-semibold hover:text-rosebrand-primary">Serviços em Destaque</a>
+      <a href="#sobre" class="block py-2 text-lilac-primary font-semibold hover:text-rosebrand-primary">Sobre Luana Cardoso</a>
+      <a href="#avaliacoes" class="block py-2 text-lilac-primary font-semibold hover:text-rosebrand-primary">Avaliações 5,0★</a>
+      <a href="#agendamento" class="block py-2 text-lilac-primary font-semibold hover:text-rosebrand-primary">Agendamento</a>
+      <a href="#localizacao" class="block py-2 text-lilac-primary font-semibold hover:text-rosebrand-primary">Localização</a>
+      <div class="pt-3 border-t border-rosegold/20 flex flex-col gap-2.5">
+        <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold w-full py-3 rounded-xl text-center text-sm font-semibold">
+          Agendar Online (Gendo)
+        </a>
+        <a href="https://wa.me/558421328740?text=Ol%C3%A1%20Cl%C3%ADnica%20Luana%20Cardoso!%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer" class="btn-lilac-outline w-full py-3 rounded-xl text-center text-sm font-semibold">
+          WhatsApp (84) 2132-8740
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       SEÇÃO HERO (FUNDO BRANCO PURO + DETALHES OURO ROSA + TIPOGRAFIA LILÁS E ROSA)
+       ======================================================================== -->
+  <section id="inicio" class="relative bg-white pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
+    <!-- Detalhes decorativos sutis em Ouro Rosa e Lilás -->
+    <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full opacity-25 blur-3xl" style="background: radial-gradient(circle, #E6B8B7 0%, transparent 70%);"></div>
+    <div class="pointer-events-none absolute top-1/2 -left-24 w-80 h-80 rounded-full opacity-20 blur-3xl" style="background: radial-gradient(circle, #E5D8F2 0%, transparent 70%);"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Coluna Textual -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-rosebrand-soft border border-rosegold-light text-rosebrand-primary text-xs sm:text-sm font-semibold">
+            <span class="text-rosegold-primary">✦</span>
+            <span>Autoestima • Bem-estar • Saúde em Extremoz - RN</span>
+          </div>
+
+          <h1 class="title-lilac text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.12]">
+            Realce sua beleza natural com <span class="italic text-rosebrand-primary">estética avançada</span> e cuidado acolhedor.
+          </h1>
+
+          <p class="text-base sm:text-lg text-plum-muted max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Na <strong class="text-lilac-primary font-semibold">Clínica de Estética Luana Cardoso</strong>, você encontra um espaço completo que reúne protocolos faciais, redução de medidas, depilação a laser e beleza capilar em um só lugar.
+          </p>
+
+          <!-- Botões Principais de Agendamento -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold w-full sm:w-auto px-7 py-4 rounded-2xl font-semibold text-base inline-flex items-center justify-center gap-2.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              Agendar pelo Site Oficial
+            </a>
+
+            <a href="https://wa.me/558421328740?text=Ol%C3%A1%20Luana%20Cardoso!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn-lilac-outline w-full sm:w-auto px-7 py-4 rounded-2xl font-semibold text-base inline-flex items-center justify-center gap-2.5">
+              <svg class="w-5 h-5 text-rosebrand-primary" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              WhatsApp (84) 2132-8740
+            </a>
+          </div>
+
+          <!-- Destaques Rápidos de Prova Social -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-4 border-t border-rosegold/25 max-w-xl mx-auto lg:mx-0">
+            <div>
+              <div class="flex items-center justify-center lg:justify-start gap-1 text-amber-400 text-sm sm:text-base font-bold">
+                <span class="text-lilac-primary font-serif text-2xl sm:text-3xl">5,0</span>
+                <span>★★★★★</span>
+              </div>
+              <p class="text-xs sm:text-sm text-rosebrand-primary font-medium">83 avaliações no Google</p>
+            </div>
+            <div>
+              <span class="block font-serif text-2xl sm:text-3xl font-bold text-lilac-primary">+5 Áreas</span>
+              <p class="text-xs sm:text-sm text-rosebrand-primary font-medium">Estética, Laser & Cabelo</p>
+            </div>
+            <div>
+              <span class="block font-serif text-2xl sm:text-3xl font-bold text-lilac-primary">18:00</span>
+              <p class="text-xs sm:text-sm text-rosebrand-primary font-medium">Atendimento em Extremoz</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Visual: Retrato da Luana Cardoso em Moldura Ouro Rosa -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md">
+            <!-- Moldura decorativa deslocada em Ouro Rosa -->
+            <div class="absolute -inset-3 rounded-[2rem] opacity-70" style="background: linear-gradient(135deg, #E6B8B7 0%, #F4EEF9 50%, #D49A9A 100%); transform: rotate(2deg);"></div>
+
+            <div class="relative bg-white p-3 rounded-[1.85rem] border-rosegold-strong shadow-xl">
+              <div class="aspect-[4/5] w-full rounded-2xl overflow-hidden bg-rosebrand-blush relative">
+                <img
+                  src="luana-cardoso.jpg"
+                  data-photo-key="luana-cardoso.jpg"
+                  alt="Luana Cardoso - Esteticista e Fundadora da Clínica de Estética Luana Cardoso"
+                  class="w-full h-full object-cover object-top"
+                  onerror="handleMissingImage(this, 'luana-cardoso.jpg', 'Retrato Luana Cardoso')"
+                />
+              </div>
+
+              <!-- Selo flutuante inferior -->
+              <div class="mt-3 px-3 py-2.5 rounded-xl bg-rosebrand-blush border border-rosegold/30 flex items-center justify-between">
+                <div>
+                  <p class="font-serif text-lg font-bold text-lilac-primary leading-tight">Luana Cardoso</p>
+                  <p class="text-xs text-rosebrand-primary font-semibold">Esteticista • @clinicaluanacardosoestetica</p>
+                </div>
+                <span class="px-3 py-1 rounded-full text-xs font-bold text-white" style="background: linear-gradient(135deg, #B76E79, #7E57A6);">
+                  Extremoz - RN
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SEÇÃO DE DESTAQUES DOS SERVIÇOS (5 PROCEDIMENTOS COM INFORMAÇÕES COMPLETAS)
+       ======================================================================== -->
+  <section id="servicos" class="py-16 sm:py-24 bg-rosebrand-blush border-y border-rosegold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Cabeçalho da Seção -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-10">
+        <span class="inline-block text-xs uppercase tracking-[0.22em] text-rosebrand-primary font-bold">
+          Protocolos & Especialidades
+        </span>
+        <h2 class="title-lilac text-3xl sm:text-5xl font-bold">
+          Serviços em Destaque na Clínica
+        </h2>
+        <div class="rosegold-divider mx-auto my-3"></div>
+        <p class="text-plum-muted text-sm sm:text-base">
+          Conheça em detalhes cada especialidade que preparamos para cuidar da sua pele, corpo e cabelos com tecnologia, segurança e resultados reais.
+        </p>
+      </div>
+
+      <!-- Filtros Interativos de Categoria -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12" role="tablist" aria-label="Filtrar serviços">
+        <button type="button" onclick="filterServices('all', this)" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold btn-rosegold">
+          Todos os Serviços (5)
+        </button>
+        <button type="button" onclick="filterServices('facial', this)" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold btn-lilac-outline">
+          Estética Facial
+        </button>
+        <button type="button" onclick="filterServices('corporal', this)" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold btn-lilac-outline">
+          Estética Corporal
+        </button>
+        <button type="button" onclick="filterServices('laser-capilar', this)" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold btn-lilac-outline">
+          Laser & Beleza Capilar
+        </button>
+      </div>
+
+      <!-- Grid dos 5 Cards de Destaque -->
+      <div id="servicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- ==================================================================
+             SERVIÇO 1: MICROAGULHAMENTO FACIAL (COM OS 4 BENEFÍCIOS DO PRINT)
+             ================================================================== -->
+        <article class="service-card card-elevated rounded-3xl overflow-hidden flex flex-col justify-between" data-category="facial">
+          <div>
+            <!-- Imagem do Procedimento -->
+            <div class="relative aspect-[4/3] w-full bg-white overflow-hidden border-b border-rosegold/20">
+              <img
+                src="servico-microagulhamento.jpg"
+                data-photo-key="servico-microagulhamento.jpg"
+                alt="Microagulhamento Facial na Clínica Luana Cardoso"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                onerror="handleMissingImage(this, 'servico-microagulhamento.jpg', 'Microagulhamento Facial')"
+              />
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full text-xs font-bold bg-white/95 text-lilac-primary border border-rosegold-light shadow-sm">
+                Estética Facial
+              </span>
+            </div>
+
+            <!-- Conteúdo Detalhado -->
+            <div class="p-6 space-y-4">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-rosebrand-primary font-bold">Renovação Celular & Colágeno</p>
+                <h3 class="title-lilac text-2xl sm:text-3xl font-bold mt-1">Microagulhamento Facial</h3>
+              </div>
+
+              <p class="text-sm text-plum-muted leading-relaxed">
+                O microagulhamento é ideal para você que deseja estimular naturalmente o colágeno e transformar a qualidade da pele:
+              </p>
+
+              <!-- Os 4 benefícios exatos do print -->
+              <ul class="space-y-2 text-sm bg-rosebrand-blush p-4 rounded-2xl border border-rosegold/25">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rosegold-primary font-bold">✦</span>
+                  <span><strong class="text-lilac-primary">Melhorar a textura</strong> da região</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rosegold-primary font-bold">✦</span>
+                  <span><strong class="text-lilac-primary">Clarear as manchas</strong> da pele</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rosegold-primary font-bold">✦</span>
+                  <span><strong class="text-lilac-primary">Amenizar as cicatrizes</strong> de acne</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rosegold-primary font-bold">✦</span>
+                  <span><strong class="text-lilac-primary">Minimizar os poros</strong> dilatados</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Rodapé do Card com Botões -->
+          <div class="px-6 pb-6 pt-2 space-y-2.5">
+            <button type="button" onclick="openServiceModal('microagulhamento')" class="w-full py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-lilac-primary bg-lilac-soft hover:bg-lilac-border/60 transition-colors">
+              Ver Detalhes do Protocolo
+            </button>
+            <div class="grid grid-cols-2 gap-2.5">
+              <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold py-2.5 px-3 rounded-xl text-center text-xs sm:text-sm font-semibold">
+                Agendar Gendo
+              </a>
+              <a href="https://wa.me/558421328740?text=Ol%C3%A1%20Luana%20Cardoso!%20Gostaria%20de%20saber%20mais%20e%20agendar%20o%20*Microagulhamento%20Facial*." target="_blank" rel="noopener noreferrer" class="btn-lilac-outline py-2.5 px-3 rounded-xl text-center text-xs sm:text-sm font-semibold">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================================================================
+             SERVIÇO 2: ESTÉTICA CORPORAL AVANÇADA & REDUÇÃO DE MEDIDAS
+             ================================================================== -->
+        <article class="service-card card-elevated rounded-3xl overflow-hidden flex flex-col justify-between" data-category="corporal">
+          <div>
+            <!-- Imagem do Procedimento -->
+            <div class="relative aspect-[4/3] w-full bg-white overflow-hidden border-b border-rosegold/20">
+              <img
+                src="servico-estetica-corporal.jpg"
+                data-photo-key="servico-estetica-corporal.jpg"
+                alt="Estética Corporal Avançada e Redução de Medidas"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                onerror="handleMissingImage(this, 'servico-estetica-corporal.jpg', 'Estética Corporal Avançada')"
+              />
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full text-xs font-bold bg-white/95 text-rosebrand-primary border border-rosegold-light shadow-sm">
+                Estética Corporal
+              </span>
+            </div>
+
+            <!-- Conteúdo Detalhado -->
+            <div class="p-6 space-y-4">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-rosebrand-primary font-bold">Autoestima • Bem-estar • Saúde</p>
+                <h3 class="title-lilac text-2xl sm:text-3xl font-bold mt-1">Estética Corporal & Redução de Medidas</h3>
+              </div>
+
+              <p class="text-sm text-plum-muted leading-relaxed">
+                Protocolos corporais personalizados e aplicações localizadas de alta performance para remodelar o contorno corporal com saúde e segurança.
+              </p>
+
+              <!-- Pilares exatos do print -->
+              <div class="grid grid-cols-3 gap-2 text-center bg-rosebrand-blush p-3 rounded-2xl border border-rosegold/25">
+                <div class="p-2 rounded-xl bg-white border border-rosegold/20">
+                  <span class="block text-rosegold-primary text-xs font-bold">01</span>
+                  <span class="block text-[11px] font-bold text-lilac-primary leading-tight mt-0.5">Cuidado Estético</span>
+                </div>
+                <div class="p-2 rounded-xl bg-white border border-rosegold/20">
+                  <span class="block text-rosegold-primary text-xs font-bold">02</span>
+                  <span class="block text-[11px] font-bold text-lilac-primary leading-tight mt-0.5">Redução de Medidas</span>
+                </div>
+                <div class="p-2 rounded-xl bg-white border border-rosegold/20">
+                  <span class="block text-rosegold-primary text-xs font-bold">03</span>
+                  <span class="block text-[11px] font-bold text-lilac-primary leading-tight mt-0.5">Estética Avançada</span>
+                </div>
+              </div>
+
+              <ul class="space-y-1.5 text-sm text-plum-text">
+                <li class="flex items-center gap-2"><span class="text-rosebrand-primary">•</span> Tratamento para gordura localizada e flacidez</li>
+                <li class="flex items-center gap-2"><span class="text-rosebrand-primary">•</span> Avaliação individualizada focada em <strong class="text-rosebrand-primary">Autoestima, Bem-estar e Saúde</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Rodapé do Card -->
+          <div class="px-6 pb-6 pt-2 space-y-2.5">
+            <button type="button" onclick="openServiceModal('corporal')" class="w-full py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-lilac-primary bg-lilac-soft hover:bg-lilac-border/60 transition-colors">
+              Ver Detalhes do Protocolo
+            </button>
+            <div class="grid grid-cols-2 gap-2.5">
+              <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold py-2.5 px-3 rounded-xl text-center text-xs sm:text-sm font-semibold">
+                Agendar Gendo
+              </a>
+              <a href="https://wa.me/558421328740?text=Ol%C3%A1%20Luana%20Cardoso!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20*Est%C3%A9tica%20Corporal%20e%20Redu%C3%A7%C3%A3o%20de%20Medidas*." target="_blank" rel="noopener noreferrer" class="btn-lilac-outline py-2.5 px-3 rounded-xl text-center text-xs sm:text-sm font-semibold">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================================================================
+             SERVIÇO 3: PROCEDIMENTOS FACIAIS & HARMONIZAÇÃO
+             ================================================================== -->
+        <article class="service-card card-elevated rounded-3xl overflow-hidden flex flex-col justify-between" data-category="facial">
+          <div>
+            <!-- Imagem do Procedimento -->
+            <div class="relative aspect-[4/3] w-full bg-white overflow-hidden border-b border-rosegold/20">
+              <img
+                src="servico-procedimento-facial.jpg"
+                data-photo-key="servico-procedimento-facial.jpg"
+                alt="Procedimentos Faciais e Harmonização na Clínica Luana Cardoso"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                onerror="handleMissingImage(this, 'servico-procedimento-facial.jpg', 'Procedimentos Faciais & Harmonização')"
+              />
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full text-xs font-bold bg-white/95 text-lilac-primary border border-rosegold-light shadow-sm">
+                Facial Avançado
+              </span>
+            </div>
+
+            <!-- Conteúdo Detalhado -->
+            <div class="p-6 space-y-4">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-rosebrand-primary font-bold">Precisão & Naturalidade</p>
+                <h3 class="title-lilac text-2xl sm:text-3xl font-bold mt-1">Procedimentos Faciais & Harmonização</h3>
+              </div>
+
+              <p class="text-sm text-plum-muted leading-relaxed">
+                Aplicações faciais de alta precisão com ativos revitalizantes e protocolos injetáveis desenvolvidos para devolver viço, firmeza e simetria sem perder sua identidade.
+              </p>
+
+              <ul class="space-y-2 text-sm bg-rosebrand-blush p-4 rounded-2xl border border-rosegold/25">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rosegold-primary font-bold">✦</span>
+                  <span><strong class="text-lilac-primary">Hidratação profunda</strong> e efeito glow imediato</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rosegold-primary font-bold">✦</span>
+                  <span><strong class="text-lilac-primary">Suavização de linhas</strong> e rejuvenescimento</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rosegold-primary font-bold">✦</span>
+                  <span><strong class="text-lilac-primary">Biossegurança rigorosa</strong> e técnica delicada</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Rodapé do Card -->
+          <div class="px-6 pb-6 pt-2 space-y-2.5">
+            <button type="button" onclick="openServiceModal('facial')" class="w-full py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-lilac-primary bg-lilac-soft hover:bg-lilac-border/60 transition-colors">
+              Ver Detalhes do Protocolo
+            </button>
+            <div class="grid grid-cols-2 gap-2.5">
+              <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold py-2.5 px-3 rounded-xl text-center text-xs sm:text-sm font-semibold">
+                Agendar Gendo
+              </a>
+              <a href="https://wa.me/558421328740?text=Ol%C3%A1%20Luana%20Cardoso!%20Gostaria%20de%20agendar%20uma%20consulta%20para%20*Procedimentos%20Faciais%20e%20Harmoniza%C3%A7%C3%A3o*." target="_blank" rel="noopener noreferrer" class="btn-lilac-outline py-2.5 px-3 rounded-xl text-center text-xs sm:text-sm font-semibold">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================================================================
+             SERVIÇO 4: DEPILAÇÃO A LASER
+             ================================================================== -->
+        <article class="service-card card-elevated rounded-3xl overflow-hidden flex flex-col justify-between" data-category="laser-capilar">
+          <div>
+            <!-- Imagem do Procedimento -->
+            <div class="relative aspect-[4/3] w-full bg-white overflow-hidden border-b border-rosegold/20">
+              <img
+                src="servico-depilacao-laser.jpg"
+                data-photo-key="servico-depilacao-laser.jpg"
+                alt="Depilação a Laser na Clínica Luana Cardoso"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                onerror="handleMissingImage(this, 'servico-depilacao-laser.jpg', 'Depilação a Laser')"
+              />
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full text-xs font-bold bg-white/95 text-rosebrand-primary border border-rosegold-light shadow-sm">
+                Tecnologia a Laser
+              </span>
+            </div>
+
+            <!-- Conteúdo Detalhado -->
+            <div class="p-6 space-y-4">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-rosebrand-primary font-bold">Praticidade & Pele Lisa</p>
+                <h3 class="title-lilac text-2xl sm:text-3xl font-bold mt-1">Depilação a Laser</h3>
+              </div>
+
+              <p class="text-sm text-plum-muted leading-relaxed">
+                Liberdade das lâminas e da cera com equipamento moderno de alta eficácia e conforto térmico para diversas regiões do corpo.
+              </p>
+
+              <ul class="space-y-2 text-sm bg-rosebrand-blush p-4 rounded-2xl border border-rosegold/25">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rosegold-primary font-bold">✦</span>
+                  <span><strong class="text-lilac-primary">Redução duradoura</strong> dos pelos desde as primeiras sessões</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rosegold-primary font-bold">✦</span>
+                  <span><strong class="text-lilac-primary">Elimina foliculite</strong> e pelos encravados</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-rosegold-primary font-bold">✦</span>
+                  <span><strong class="text-lilac-primary">Sessões rápidas</strong> para pernas, axilas, virilha, buço e mais</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Rodapé do Card -->
+          <div class="px-6 pb-6 pt-2 space-y-2.5">
+            <button type="button" onclick="openServiceModal('laser')" class="w-full py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-lilac-primary bg-lilac-soft hover:bg-lilac-border/60 transition-colors">
+              Ver Detalhes do Protocolo
+            </button>
+            <div class="grid grid-cols-2 gap-2.5">
+              <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold py-2.5 px-3 rounded-xl text-center text-xs sm:text-sm font-semibold">
+                Agendar Gendo
+              </a>
+              <a href="https://wa.me/558421328740?text=Ol%C3%A1%20Luana%20Cardoso!%20Gostaria%20de%20saber%20os%20valores%20e%20datas%20da%20*Depila%C3%A7%C3%A3o%20a%20Laser*." target="_blank" rel="noopener noreferrer" class="btn-lilac-outline py-2.5 px-3 rounded-xl text-center text-xs sm:text-sm font-semibold">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================================================================
+             SERVIÇO 5: BELEZA CAPILAR, MECHAS & TRATAMENTOS
+             ================================================================== -->
+        <article class="service-card card-elevated rounded-3xl overflow-hidden flex flex-col justify-between md:col-span-2 lg:col-span-2" data-category="laser-capilar">
+          <div class="grid grid-cols-1 md:grid-cols-12 h-full">
+            <!-- Imagem do Procedimento -->
+            <div class="md:col-span-5 relative min-h-[260px] bg-white overflow-hidden border-b md:border-b-0 md:border-r border-rosegold/20">
+              <img
+                src="servico-cabelo-mechas.jpg"
+                data-photo-key="servico-cabelo-mechas.jpg"
+                alt="Beleza Capilar, Mechas e Tratamentos na Clínica Luana Cardoso"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                onerror="handleMissingImage(this, 'servico-cabelo-mechas.jpg', 'Beleza Capilar & Mechas')"
+              />
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full text-xs font-bold bg-white/95 text-lilac-primary border border-rosegold-light shadow-sm">
+                Espaço Completo de Beleza
+              </span>
+            </div>
+
+            <!-- Conteúdo Detalhado -->
+            <div class="md:col-span-7 p-6 sm:p-8 flex flex-col justify-between space-y-5">
+              <div class="space-y-4">
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-rosebrand-primary font-bold">"No espaço tem de tudo!"</p>
+                  <h3 class="title-lilac text-2xl sm:text-3xl font-bold mt-1">Beleza Capilar, Mechas & Tratamentos</h3>
+                </div>
+
+                <p class="text-sm sm:text-base text-plum-muted leading-relaxed">
+                  Além dos protocolos estéticos avançados, nosso espaço conta com atendimento capilar especializado para transformar, iluminar e tratar seus fios com acabamento impecável.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm bg-rosebrand-blush p-4 rounded-2xl border border-rosegold/25">
+                  <div class="flex items-start gap-2">
+                    <span class="text-rosegold-primary font-bold">✦</span>
+                    <span><strong class="text-lilac-primary">Mechas & Iluminação</strong> personalizadas com tons naturais</span>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <span class="text-rosegold-primary font-bold">✦</span>
+                    <span><strong class="text-lilac-primary">Cronograma Capilar</strong>, nutrição e reconstrução dos fios</span>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <span class="text-rosegold-primary font-bold">✦</span>
+                    <span><strong class="text-lilac-primary">Escova & Modelagem</strong> com ondas e brilho espelhado</span>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <span class="text-rosegold-primary font-bold">✦</span>
+                    <span><strong class="text-lilac-primary">Dia de Beleza Completo</strong> em um único ambiente</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Rodapé do Card -->
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <button type="button" onclick="openServiceModal('capilar')" class="py-3 px-5 rounded-xl text-xs sm:text-sm font-semibold text-lilac-primary bg-lilac-soft hover:bg-lilac-border/60 transition-colors">
+                  Ver Detalhes
+                </button>
+                <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold flex-1 py-3 px-5 rounded-xl text-center text-xs sm:text-sm font-semibold">
+                  Agendar no Gendo
+                </a>
+                <a href="https://wa.me/558421328740?text=Ol%C3%A1%20Cl%C3%ADnica%20Luana%20Cardoso!%20Gostaria%20de%20agendar%20um%20atendimento%20de%20*Beleza%20Capilar%20%2F%20Mechas*." target="_blank" rel="noopener noreferrer" class="btn-lilac-outline py-3 px-5 rounded-xl text-center text-xs sm:text-sm font-semibold">
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SEÇÃO SOBRE A PROFISSIONAL (LUANA CARDOSO)
+       ======================================================================== -->
+  <section id="sobre" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Foto Editorial -->
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <div class="relative max-w-md mx-auto">
+            <div class="rounded-[2rem] p-3 bg-rosebrand-blush border-rosegold-strong shadow-lg">
+              <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-white">
+                <img
+                  src="luana-cardoso.jpg"
+                  data-photo-key="luana-cardoso.jpg"
+                  alt="Luana Cardoso Esteticista"
+                  class="w-full h-full object-cover object-top"
+                  onerror="handleMissingImage(this, 'luana-cardoso.jpg', 'Foto Luana Cardoso')"
+                />
+              </div>
+            </div>
+            <!-- Card flutuante de diferenciais -->
+            <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-6 bg-white p-4 rounded-2xl border border-rosegold-light shadow-xl max-w-xs">
+              <p class="text-xs uppercase tracking-wider text-rosebrand-primary font-bold">Atendimento Humanizado</p>
+              <p class="font-serif text-xl font-bold text-lilac-primary mt-0.5">"Cada paciente é única e merece um protocolo exclusivo."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- História e Filosofia da Clínica -->
+        <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+          <span class="inline-block text-xs uppercase tracking-[0.22em] text-rosebrand-primary font-bold">
+            Sobre a Clínica
+          </span>
+          <h2 class="title-lilac text-3xl sm:text-5xl font-bold leading-tight">
+            Um espaço acolhedor pensado para sua <span class="italic text-rosebrand-primary">autoestima e bem-estar</span>.
+          </h2>
+          <div class="rosegold-divider"></div>
+
+          <p class="text-plum-muted text-base leading-relaxed">
+            Localizada no Conjunto El Shaday, em <strong class="text-lilac-primary">Extremoz - RN</strong>, a <strong class="text-lilac-primary">Clínica de Estética Luana Cardoso</strong> nasceu com o propósito de unir estética avançada, cuidado humanizado e praticidade em um ambiente moderno e acolhedor.
+          </p>
+
+          <p class="text-plum-muted text-base leading-relaxed">
+            Com uma equipe atenciosa e protocolos personalizados, oferecemos desde tratamentos faciais de alta precisão — como microagulhamento e harmonização — até redução de medidas, depilação a laser e cuidados capilares completos.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-rosebrand-blush border border-rosegold/25">
+              <span class="text-rosegold-primary text-lg font-bold">01.</span>
+              <h3 class="font-serif text-xl font-bold text-lilac-primary mt-1">Autoestima</h3>
+              <p class="text-xs text-plum-muted mt-1">Resultados naturais que valorizam seus traços e sua confiança.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-rosebrand-blush border border-rosegold/25">
+              <span class="text-rosegold-primary text-lg font-bold">02.</span>
+              <h3 class="font-serif text-xl font-bold text-lilac-primary mt-1">Bem-estar</h3>
+              <p class="text-xs text-plum-muted mt-1">Ambiente climatizado, acolhedor e atendimento pontual.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-rosebrand-blush border border-rosegold/25">
+              <span class="text-rosegold-primary text-lg font-bold">03.</span>
+              <h3 class="font-serif text-xl font-bold text-lilac-primary mt-1">Saúde</h3>
+              <p class="text-xs text-plum-muted mt-1">Biossegurança rigorosa e avaliação individual antes de cada sessão.</p>
+            </div>
+          </div>
+
+          <div class="pt-3 flex flex-wrap gap-3">
+            <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold px-6 py-3.5 rounded-xl text-sm font-semibold">
+              Agendar Avaliação Online
+            </a>
+            <a href="https://www.instagram.com/clinicaluanacardosoestetica/" target="_blank" rel="noopener noreferrer" class="btn-lilac-outline px-6 py-3.5 rounded-xl text-sm font-semibold">
+              Acompanhar no Instagram
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SEÇÃO DE AVALIAÇÕES DO GOOGLE (NOTA 5,0 ★ • 83 AVALIAÇÕES REAIS)
+       ======================================================================== -->
+  <section id="avaliacoes" class="py-16 sm:py-24 bg-rosebrand-blush border-y border-rosegold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-14">
+        <span class="inline-block text-xs uppercase tracking-[0.22em] text-rosebrand-primary font-bold">
+          Reconhecimento das Nossas Clientes
+        </span>
+        <h2 class="title-lilac text-3xl sm:text-5xl font-bold">
+          Nota Máxima 5,0 no Google
+        </h2>
+        <div class="rosegold-divider mx-auto my-3"></div>
+        <p class="text-plum-muted text-sm sm:text-base">
+          Confira a experiência real de quem já visitou a Clínica de Estética Luana Cardoso em Extremoz - RN.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+
+        <!-- Card Resumo Oficial (Inspirado no Print 1: 5,0 estrelas • 83 avaliações) -->
+        <div class="lg:col-span-4 card-elevated rounded-3xl p-7 flex flex-col justify-between bg-white">
+          <div>
+            <div class="flex items-center justify-between border-b border-rosegold/20 pb-4">
+              <span class="font-bold text-lilac-primary text-base">Resumo de avaliações</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-rosebrand-soft text-rosebrand-primary font-semibold">Google Verificado</span>
+            </div>
+
+            <div class="my-6 flex items-center justify-between gap-4">
+              <!-- Barras de 5 a 1 -->
+              <div class="flex-1 space-y-2 text-xs font-semibold text-plum-muted">
+                <div class="flex items-center gap-2">
+                  <span class="w-3">5</span>
+                  <div class="flex-1 h-2.5 rounded-full bg-rosebrand-soft overflow-hidden">
+                    <div class="h-full w-full rounded-full bg-amber-400"></div>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-3">4</span>
+                  <div class="flex-1 h-2.5 rounded-full bg-rosebrand-soft"></div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-3">3</span>
+                  <div class="flex-1 h-2.5 rounded-full bg-rosebrand-soft"></div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-3">2</span>
+                  <div class="flex-1 h-2.5 rounded-full bg-rosebrand-soft"></div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-3">1</span>
+                  <div class="flex-1 h-2.5 rounded-full bg-rosebrand-soft"></div>
+                </div>
+              </div>
+
+              <!-- Nota 5,0 Gigante -->
+              <div class="text-center pl-2">
+                <div class="font-serif text-5xl font-bold text-lilac-primary leading-none">5,0</div>
+                <div class="text-amber-400 text-lg tracking-wider my-1">★★★★★</div>
+                <div class="text-xs font-bold text-rosebrand-primary">83 avaliações</div>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=R.+Shalon,+14+-+El+Shaday,+Extremoz+-+RN,+59575-000" target="_blank" rel="noopener noreferrer" class="btn-lilac-outline w-full py-3 rounded-xl text-center text-xs sm:text-sm font-semibold">
+            Ver Todas no Google Maps
+          </a>
+        </div>
+
+        <!-- Os 3 Depoimentos Reais do Print -->
+        <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Avaliação 1: Cliente L -->
+          <div class="card-elevated rounded-3xl p-6 flex flex-col justify-between bg-white">
+            <div class="space-y-4">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold text-base shadow-sm" style="background: linear-gradient(135deg, #7E57A6, #6B468E);">
+                  L
+                </div>
+                <div>
+                  <p class="font-bold text-lilac-primary text-sm">Cliente L</p>
+                  <div class="text-amber-400 text-xs">★★★★★</div>
+                </div>
+              </div>
+              <p class="text-sm text-plum-text leading-relaxed italic">
+                "Um ótimo atendimento, amei no <strong class="text-rosebrand-primary not-italic">espaço</strong> tem de <strong class="text-lilac-primary not-italic">tudo!</strong>"
+              </p>
+            </div>
+            <div class="pt-4 mt-4 border-t border-rosegold/20 text-[11px] text-rosegold-primary font-semibold">
+              Avaliação 5,0 ★ • Google
+            </div>
+          </div>
+
+          <!-- Avaliação 2: Cliente R -->
+          <div class="card-elevated rounded-3xl p-6 flex flex-col justify-between bg-white">
+            <div class="space-y-4">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold text-base shadow-sm" style="background: linear-gradient(135deg, #C24D7D, #9E3B64);">
+                  R
+                </div>
+                <div>
+                  <p class="font-bold text-lilac-primary text-sm">Cliente R</p>
+                  <div class="text-amber-400 text-xs">★★★★★</div>
+                </div>
+              </div>
+              <p class="text-sm text-plum-text leading-relaxed italic">
+                "A <strong class="text-lilac-primary not-italic">equipe</strong> é super atenciosa, o <strong class="text-rosebrand-primary not-italic">ambiente</strong> é acolhedor"
+              </p>
+            </div>
+            <div class="pt-4 mt-4 border-t border-rosegold/20 text-[11px] text-rosegold-primary font-semibold">
+              Avaliação 5,0 ★ • Google
+            </div>
+          </div>
+
+          <!-- Avaliação 3: Cliente Verificada -->
+          <div class="card-elevated rounded-3xl p-6 flex flex-col justify-between bg-white">
+            <div class="space-y-4">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold text-base shadow-sm" style="background: linear-gradient(135deg, #B76E79, #D49A9A);">
+                  ✦
+                </div>
+                <div>
+                  <p class="font-bold text-lilac-primary text-sm">Cliente Verificada</p>
+                  <div class="text-amber-400 text-xs">★★★★★</div>
+                </div>
+              </div>
+              <p class="text-sm text-plum-text leading-relaxed italic">
+                "<strong class="text-lilac-primary not-italic">Vale</strong> muiiiiito a pena ir fazer uma <strong class="text-rosebrand-primary not-italic">visita</strong> pois a <strong class="text-lilac-primary not-italic">experiência</strong> é fantástica."
+              </p>
+            </div>
+            <div class="pt-4 mt-4 border-t border-rosegold/20 text-[11px] text-rosegold-primary font-semibold">
+              Avaliação 5,0 ★ • Google
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SEÇÃO DE AGENDAMENTO RÁPIDO & INTELIGENTE (GENDO + WHATSAPP)
+       ======================================================================== -->
+  <section id="agendamento" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-[2rem] p-6 sm:p-10 lg:p-12 bg-rosebrand-blush border-rosegold-strong shadow-xl relative overflow-hidden">
+
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-8">
+          <span class="inline-block text-xs uppercase tracking-[0.22em] text-rosebrand-primary font-bold">
+            Reserve Seu Horário
+          </span>
+          <h2 class="title-lilac text-3xl sm:text-4xl lg:text-5xl font-bold">
+            Agendamento Rápido e Personalizado
+          </h2>
+          <p class="text-sm sm:text-base text-plum-muted">
+            Escolha o procedimento desejado e agende diretamente pelo nosso sistema online <strong class="text-lilac-primary">Gendo</strong> ou envie sua solicitação pronta pelo <strong class="text-rosebrand-primary">WhatsApp</strong>.
+          </p>
+        </div>
+
+        <form id="bookingForm" class="bg-white p-6 sm:p-8 rounded-3xl border border-rosegold/30 shadow-sm space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- Nome da Cliente -->
+            <div>
+              <label for="clientName" class="block text-xs font-bold uppercase tracking-wider text-lilac-primary mb-2">
+                Seu Nome Completo
+              </label>
+              <input
+                type="text"
+                id="clientName"
+                placeholder="Ex: Maria Clara"
+                class="w-full px-4 py-3.5 rounded-xl bg-rosebrand-blush/60 border border-rosegold-light/60 text-plum-text placeholder:text-plum-muted/60 focus:outline-none focus:border-rosegold-primary text-sm"
+              />
+            </div>
+
+            <!-- Procedimento Desejado -->
+            <div>
+              <label for="serviceSelect" class="block text-xs font-bold uppercase tracking-wider text-lilac-primary mb-2">
+                Procedimento Desejado
+              </label>
+              <select
+                id="serviceSelect"
+                class="w-full px-4 py-3.5 rounded-xl bg-rosebrand-blush/60 border border-rosegold-light/60 text-plum-text focus:outline-none focus:border-rosegold-primary text-sm"
+              >
+                <option value="Microagulhamento Facial">Microagulhamento Facial</option>
+                <option value="Estética Corporal & Redução de Medidas">Estética Corporal & Redução de Medidas</option>
+                <option value="Procedimentos Faciais & Harmonização">Procedimentos Faciais & Harmonização</option>
+                <option value="Depilação a Laser">Depilação a Laser</option>
+                <option value="Beleza Capilar, Mechas & Tratamentos">Beleza Capilar, Mechas & Tratamentos</option>
+                <option value="Avaliação Estética Personalizada">Avaliação Estética Personalizada</option>
+              </select>
+            </div>
+
+            <!-- Dia Preferido -->
+            <div>
+              <label for="daySelect" class="block text-xs font-bold uppercase tracking-wider text-lilac-primary mb-2">
+                Dia de Preferência
+              </label>
+              <select
+                id="daySelect"
+                class="w-full px-4 py-3.5 rounded-xl bg-rosebrand-blush/60 border border-rosegold-light/60 text-plum-text focus:outline-none focus:border-rosegold-primary text-sm"
+              >
+                <option value="Hoje">Hoje (até às 18:00)</option>
+                <option value="Amanhã">Amanhã</option>
+                <option value="Segunda-feira">Segunda-feira</option>
+                <option value="Terça-feira">Terça-feira</option>
+                <option value="Quarta-feira">Quarta-feira</option>
+                <option value="Quinta-feira">Quinta-feira</option>
+                <option value="Sexta-feira">Sexta-feira</option>
+                <option value="Sábado">Sábado</option>
+              </select>
+            </div>
+
+            <!-- Turno Preferido -->
+            <div>
+              <label for="shiftSelect" class="block text-xs font-bold uppercase tracking-wider text-lilac-primary mb-2">
+                Melhor Turno
+              </label>
+              <select
+                id="shiftSelect"
+                class="w-full px-4 py-3.5 rounded-xl bg-rosebrand-blush/60 border border-rosegold-light/60 text-plum-text focus:outline-none focus:border-rosegold-primary text-sm"
+              >
+                <option value="Manhã">Manhã</option>
+                <option value="Tarde (até às 18:00)">Tarde (até às 18:00)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Botões de Envio -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <button type="button" onclick="sendWhatsAppBooking()" class="btn-rosegold py-4 px-6 rounded-2xl font-semibold text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              Agendar pelo WhatsApp
+            </button>
+
+            <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-lilac-outline py-4 px-6 rounded-2xl font-semibold text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
+              <svg class="w-5 h-5 text-rosegold-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              Agendar Online no Gendo
+            </a>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SEÇÃO DE LOCALIZAÇÃO, CONTATO & HORÁRIOS (EXTREMOZ - RN)
+       ======================================================================== -->
+  <section id="localizacao" class="py-16 sm:py-24 bg-rosebrand-blush border-t border-rosegold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
+        <span class="inline-block text-xs uppercase tracking-[0.22em] text-rosebrand-primary font-bold">
+          Venha Nos Visitar
+        </span>
+        <h2 class="title-lilac text-3xl sm:text-5xl font-bold">
+          Localização & Atendimento
+        </h2>
+        <div class="rosegold-divider mx-auto my-3"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+
+        <!-- Card Informações Oficiais do Print 7 -->
+        <div class="lg:col-span-5 card-elevated rounded-3xl p-7 sm:p-8 bg-white flex flex-col justify-between space-y-6">
+          <div class="space-y-5">
+            <h3 class="title-lilac text-2xl sm:text-3xl font-bold">Clínica de Estética Luana Cardoso</h3>
+
+            <!-- Endereço -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-rosebrand-soft border border-rosegold/30 flex items-center justify-center shrink-0 text-rosegold-primary">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-rosebrand-primary">Endereço</p>
+                <p id="clinicAddress" class="text-sm font-medium text-plum-text mt-0.5">
+                  R. Shalon, 14 - 1º andar, Conjunto - El Shaday, Extremoz - RN, 59575-000
+                </p>
+              </div>
+            </div>
+
+            <!-- Horário -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-rosebrand-soft border border-rosegold/30 flex items-center justify-center shrink-0 text-rosegold-primary">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-rosebrand-primary">Horário de Funcionamento</p>
+                <p class="text-sm font-semibold text-emerald-600 mt-0.5">Aberto · <span class="text-plum-text font-medium">Fecha às 18:00 (Seg a Sáb)</span></p>
+              </div>
+            </div>
+
+            <!-- Site Oficial Gendo -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-rosebrand-soft border border-rosegold/30 flex items-center justify-center shrink-0 text-rosegold-primary">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-rosebrand-primary">Agendamento Online</p>
+                <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-lilac-primary hover:text-rosebrand-primary underline mt-0.5 inline-block">
+                  clinicaluanacardoso.gendo.app
+                </a>
+              </div>
+            </div>
+
+            <!-- Telefone / WhatsApp -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-rosebrand-soft border border-rosegold/30 flex items-center justify-center shrink-0 text-rosegold-primary">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-rosebrand-primary">Telefone & WhatsApp</p>
+                <div class="flex items-center gap-3 mt-0.5">
+                  <a href="https://wa.me/558421328740" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-lilac-primary hover:text-rosebrand-primary">
+                    (84) 2132-8740
+                  </a>
+                  <span class="text-rosegold-light">|</span>
+                  <a href="tel:+558421328740" class="text-xs font-semibold text-rosebrand-primary hover:underline">
+                    Ligar agora
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Botões de Ação de Endereço -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 border-t border-rosegold/20">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=R.+Shalon,+14+-+El+Shaday,+Extremoz+-+RN,+59575-000" target="_blank" rel="noopener noreferrer" class="btn-rosegold py-3 px-4 rounded-xl text-center text-xs sm:text-sm font-semibold">
+              Como Chegar
+            </a>
+            <button type="button" onclick="copyClinicAddress()" class="btn-lilac-outline py-3 px-4 rounded-xl text-center text-xs sm:text-sm font-semibold">
+              Copiar Endereço
+            </button>
+          </div>
+        </div>
+
+        <!-- Mapa Interativo Incorporado -->
+        <div class="lg:col-span-7 rounded-3xl overflow-hidden border-rosegold-strong shadow-lg min-h-[360px] bg-white">
+          <iframe
+            title="Mapa da Clínica de Estética Luana Cardoso em Extremoz - RN"
+            src="https://maps.google.com/maps?q=R.%20Shalon,%2014%20-%20Conjunto%20El%20Shaday,%20Extremoz%20-%20RN,%2059575-000&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full min-h-[360px] border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FOOTER ELEGANTE (BRANCO PURO + DETALHES OURO ROSA + TIPOGRAFIA LILÁS/ROSA)
+       ======================================================================== -->
+  <footer class="bg-white border-t border-rosegold/25 pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-rosegold/20">
+
+        <!-- Coluna 1: Marca -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl flex items-center justify-center text-white font-serif font-bold text-lg" style="background: linear-gradient(135deg, #B76E79 0%, #E5B2B8 55%, #7E57A6 100%);">
+              LC
+            </div>
+            <div>
+              <span class="block font-serif text-xl font-bold text-lilac-primary leading-none">Luana Cardoso</span>
+              <span class="block text-[10px] uppercase tracking-[0.2em] text-rosebrand-primary font-semibold mt-1">Clínica de Estética</span>
+            </div>
+          </div>
+          <p class="text-sm text-plum-muted leading-relaxed">
+            Autoestima, bem-estar e saúde em um espaço completo de estética facial, corporal, laser e beleza capilar em Extremoz - RN.
+          </p>
+        </div>
+
+        <!-- Coluna 2: Links Rápidos -->
+        <div class="space-y-3">
+          <h4 class="font-serif text-xl font-bold text-lilac-primary">Navegação</h4>
+          <ul class="space-y-2 text-sm text-plum-muted">
+            <li><a href="#servicos" class="hover:text-rosebrand-primary transition-colors">Microagulhamento & Faciais</a></li>
+            <li><a href="#servicos" class="hover:text-rosebrand-primary transition-colors">Estética Corporal & Redução de Medidas</a></li>
+            <li><a href="#servicos" class="hover:text-rosebrand-primary transition-colors">Depilação a Laser</a></li>
+            <li><a href="#servicos" class="hover:text-rosebrand-primary transition-colors">Beleza Capilar & Mechas</a></li>
+            <li><a href="#avaliacoes" class="hover:text-rosebrand-primary transition-colors">Avaliações 5,0 ★ no Google</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna 3: Contato & Ferramenta de Imagens -->
+        <div class="space-y-3">
+          <h4 class="font-serif text-xl font-bold text-lilac-primary">Contato & Agendamento</h4>
+          <p class="text-sm text-plum-muted">R. Shalon, 14 - 1º andar, Conjunto El Shaday, Extremoz - RN, 59575-000</p>
+          <p class="text-sm font-semibold text-rosebrand-primary">WhatsApp / Tel: (84) 2132-8740</p>
+          <div class="pt-1 flex flex-wrap gap-2">
+            <a href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold px-4 py-2 rounded-xl text-xs font-semibold">
+              clinicaluanacardoso.gendo.app
+            </a>
+            <button type="button" onclick="openPhotoLoaderModal()" class="btn-lilac-outline px-4 py-2 rounded-xl text-xs font-semibold">
+              Carregar Fotos Localmente
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-plum-muted">
+        <p>© 2026 Clínica de Estética Luana Cardoso • Todos os direitos reservados.</p>
+        <p class="text-rosebrand-primary font-medium">@clinicaluanacardosoestetica • Extremoz - RN</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       BOTÃO FLUTUANTE WHATSAPP / AGENDAMENTO (CANTO INFERIOR DIREITO)
+       ======================================================================== -->
+  <a
+    href="https://wa.me/558421328740?text=Ol%C3%A1%20Cl%C3%ADnica%20Luana%20Cardoso!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Agendar pelo WhatsApp"
+    class="fixed bottom-5 right-5 z-40 btn-rosegold px-4 py-3.5 rounded-full flex items-center gap-2.5 shadow-2xl border border-white/50"
+  >
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span class="text-xs sm:text-sm font-bold tracking-wide">Agendar WhatsApp</span>
+  </a>
+
+  <!-- ========================================================================
+       MODAL: DETALHES DO PROCEDIMENTO ("SAIBA MAIS")
+       ======================================================================== -->
+  <div id="serviceModal" class="hidden fixed inset-0 z-50 bg-plum-text/55 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="animate-modal bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 border-rosegold-strong shadow-2xl relative">
+      <button type="button" onclick="closeServiceModal()" aria-label="Fechar janela" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-rosebrand-soft text-rosebrand-primary hover:bg-rosegold-tint flex items-center justify-center font-bold">
+        ✕
+      </button>
+
+      <span id="modalTag" class="inline-block text-xs uppercase tracking-widest text-rosebrand-primary font-bold">
+        Especialidade
+      </span>
+      <h3 id="modalTitle" class="title-lilac text-2xl sm:text-3xl font-bold mt-1">
+        Nome do Procedimento
+      </h3>
+      <div class="rosegold-divider my-3"></div>
+
+      <p id="modalDesc" class="text-sm text-plum-muted leading-relaxed mb-4"></p>
+
+      <div class="bg-rosebrand-blush p-4 rounded-2xl border border-rosegold/25 mb-6">
+        <p class="text-xs font-bold uppercase tracking-wider text-lilac-primary mb-2">Principais Benefícios:</p>
+        <ul id="modalBenefits" class="space-y-1.5 text-sm text-plum-text"></ul>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <a id="modalGendoBtn" href="https://clinicaluanacardoso.gendo.app" target="_blank" rel="noopener noreferrer" class="btn-rosegold py-3 px-4 rounded-xl text-center text-sm font-semibold">
+          Agendar no Gendo
+        </a>
+        <a id="modalWaBtn" href="https://wa.me/558421328740" target="_blank" rel="noopener noreferrer" class="btn-lilac-outline py-3 px-4 rounded-xl text-center text-sm font-semibold">
+          Dúvidas no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL: CARREGADOR DE FOTOS LOCAIS (PRÉ-VISUALIZAÇÃO INSTANTÂNEA)
+       ======================================================================== -->
+  <div id="photoLoaderModal" class="hidden fixed inset-0 z-50 bg-plum-text/55 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="animate-modal bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 border-rosegold-strong shadow-2xl relative max-h-[90vh] overflow-y-auto">
+      <button type="button" onclick="closePhotoLoaderModal()" aria-label="Fechar carregador de fotos" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-rosebrand-soft text-rosebrand-primary hover:bg-rosegold-tint flex items-center justify-center font-bold">
+        ✕
+      </button>
+
+      <span class="inline-block text-xs uppercase tracking-widest text-rosebrand-primary font-bold">
+        Gerenciador Visual de Imagens
+      </span>
+      <h3 class="title-lilac text-2xl sm:text-3xl font-bold mt-1">
+        Carregar Fotos Reais na Página
+      </h3>
+      <div class="rosegold-divider my-3"></div>
+      <p class="text-sm text-plum-muted mb-5">
+        Para exibir as fotos permanentemente quando hospedar o site, salve cada imagem na mesma pasta deste arquivo HTML com os nomes abaixo. Se quiser pré-visualizar agora mesmo, selecione cada foto pelo botão ao lado:
+      </p>
+
+      <div class="space-y-3">
+        <div class="p-3.5 rounded-2xl bg-rosebrand-blush border border-rosegold/25 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <p class="text-sm font-bold text-lilac-primary">1. Retrato Luana Cardoso</p>
+            <code class="text-xs text-rosebrand-primary font-mono">luana-cardoso.jpg</code>
+          </div>
+          <label class="btn-rosegold px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer text-center">
+            Escolher Foto
+            <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 'luana-cardoso.jpg')" />
+          </label>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-rosebrand-blush border border-rosegold/25 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <p class="text-sm font-bold text-lilac-primary">2. Microagulhamento Facial</p>
+            <code class="text-xs text-rosebrand-primary font-mono">servico-microagulhamento.jpg</code>
+          </div>
+          <label class="btn-rosegold px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer text-center">
+            Escolher Foto
+            <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 'servico-microagulhamento.jpg')" />
+          </label>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-rosebrand-blush border border-rosegold/25 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <p class="text-sm font-bold text-lilac-primary">3. Estética Corporal & Redução de Medidas</p>
+            <code class="text-xs text-rosebrand-primary font-mono">servico-estetica-corporal.jpg</code>
+          </div>
+          <label class="btn-rosegold px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer text-center">
+            Escolher Foto
+            <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 'servico-estetica-corporal.jpg')" />
+          </label>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-rosebrand-blush border border-rosegold/25 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <p class="text-sm font-bold text-lilac-primary">4. Procedimentos Faciais & Harmonização</p>
+            <code class="text-xs text-rosebrand-primary font-mono">servico-procedimento-facial.jpg</code>
+          </div>
+          <label class="btn-rosegold px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer text-center">
+            Escolher Foto
+            <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 'servico-procedimento-facial.jpg')" />
+          </label>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-rosebrand-blush border border-rosegold/25 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <p class="text-sm font-bold text-lilac-primary">5. Depilação a Laser</p>
+            <code class="text-xs text-rosebrand-primary font-mono">servico-depilacao-laser.jpg</code>
+          </div>
+          <label class="btn-rosegold px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer text-center">
+            Escolher Foto
+            <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 'servico-depilacao-laser.jpg')" />
+          </label>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-rosebrand-blush border border-rosegold/25 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <p class="text-sm font-bold text-lilac-primary">6. Beleza Capilar, Mechas & Tratamentos</p>
+            <code class="text-xs text-rosebrand-primary font-mono">servico-cabelo-mechas.jpg</code>
+          </div>
+          <label class="btn-rosegold px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer text-center">
+            Escolher Foto
+            <input type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event, 'servico-cabelo-mechas.jpg')" />
+          </label>
+        </div>
+      </div>
+
+      <div class="mt-6 text-right">
+        <button type="button" onclick="closePhotoLoaderModal()" class="btn-lilac-outline px-6 py-2.5 rounded-xl text-sm font-semibold">
+          Concluir
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       TOAST NOTIFICATION (AVISO VISUAL SEM ALERT)
+       ======================================================================== -->
+  <div id="toastNotice" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-lilac-deep text-white px-5 py-3 rounded-2xl shadow-xl border border-rosegold-champagne text-xs sm:text-sm font-semibold">
+    Mensagem de aviso
+  </div>
+
+  <!-- ========================================================================
+       JAVASCRIPT INTERATIVO (FILTROS, MODAIS, WHATSAPP, IMAGENS E CLIPBOARD)
+       ======================================================================== -->
+  <script>
+    // 1. Toggle Menu Mobile
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+    }
+
+    // 2. Filtro de Categorias dos Serviços
+    function filterServices(category, clickedBtn) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('btn-rosegold', 'active');
+        btn.classList.add('btn-lilac-outline');
+      });
+      clickedBtn.classList.remove('btn-lilac-outline');
+      clickedBtn.classList.add('btn-rosegold', 'active');
+
+      document.querySelectorAll('.service-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // 3. Dados Detalhados dos Procedimentos para o Modal
+    const serviceDetails = {
+      microagulhamento: {
+        tag: 'Estética Facial Avançada',
+        title: 'Microagulhamento Facial',
+        desc: 'Tratamento minimamente invasivo que cria microcanais na pele para estimular intensamente a produção natural de colágeno e elastina, potencializando a permeação de ativos clareadores e rejuvenescedores.',
+        benefits: [
+          'Melhorar a textura e uniformidade da região',
+          'Clarear as manchas e melasma leve',
+          'Amenizar as cicatrizes de acne',
+          'Minimizar os poros dilatados e linhas finas'
+        ],
+        waText: 'Olá Luana Cardoso! Gostaria de agendar uma avaliação para o *Microagulhamento Facial*.'
+      },
+      corporal: {
+        tag: 'Cuidado Estético • Redução de Medidas • Estética Avançada',
+        title: 'Estética Corporal & Redução de Medidas',
+        desc: 'Protocolos corporais estratégicos voltados para remodelagem corporal, melhora do contorno e redução de gordura localizada, sempre priorizando sua autoestima, bem-estar e saúde.',
+        benefits: [
+          'Redução de medidas e gordura localizada',
+          'Melhora da firmeza e qualidade da pele corporal',
+          'Protocolos personalizados conforme seu objetivo',
+          'Acompanhamento dedicado para autoestima e saúde'
+        ],
+        waText: 'Olá Luana Cardoso! Gostaria de agendar uma avaliação para *Estética Corporal e Redução de Medidas*.'
+      },
+      facial: {
+        tag: 'Harmonização & Rejuvenescimento',
+        title: 'Procedimentos Faciais & Harmonização',
+        desc: 'Aplicações faciais de alta precisão com ativos hidratantes, bioestimuladores e técnicas avançadas que realçam seus traços naturais com segurança e delicadeza.',
+        benefits: [
+          'Revitalização profunda e brilho natural (Glow)',
+          'Suavização de linhas de expressão',
+          'Equilíbrio estético respeitando sua naturalidade',
+          'Atendimento seguro com materiais descartáveis e certificados'
+        ],
+        waText: 'Olá Luana Cardoso! Gostaria de saber mais sobre *Procedimentos Faciais e Harmonização*.'
+      },
+      laser: {
+        tag: 'Tecnologia & Conforto',
+        title: 'Depilação a Laser',
+        desc: 'Tecnologia moderna para redução duradoura dos pelos em pernas, axilas, virilha, rosto e outras regiões, proporcionando uma pele macia e livre de irritações.',
+        benefits: [
+          'Redução progressiva e duradoura dos pelos',
+          'Previne e trata foliculite e pelos encravados',
+          'Sessões rápidas e seguras para diferentes áreas',
+          'Mais praticidade e conforto no dia a dia'
+        ],
+        waText: 'Olá Luana Cardoso! Gostaria de saber sobre pacotes e horários de *Depilação a Laser*.'
+      },
+      capilar: {
+        tag: 'Espaço Completo de Beleza',
+        title: 'Beleza Capilar, Mechas & Tratamentos',
+        desc: 'Cuidados completos para os cabelos dentro da nossa clínica: iluminação, mechas personalizadas, hidratação profunda, reconstrução e finalização com movimento natural.',
+        benefits: [
+          'Mechas e iluminação sob medida para o seu tom de pele',
+          'Tratamentos de reconstrução, nutrição e brilho',
+          'Finalização profissional com ondas ou escova modelada',
+          'Comodidade de cuidar do rosto, corpo e cabelo no mesmo lugar'
+        ],
+        waText: 'Olá Luana Cardoso! Gostaria de agendar um atendimento de *Beleza Capilar e Mechas*.'
+      }
+    };
+
+    function openServiceModal(key) {
+      const info = serviceDetails[key];
+      if (!info) return;
+
+      document.getElementById('modalTag').textContent = info.tag;
+      document.getElementById('modalTitle').textContent = info.title;
+      document.getElementById('modalDesc').textContent = info.desc;
+
+      const listEl = document.getElementById('modalBenefits');
+      listEl.innerHTML = info.benefits.map(b => `<li class="flex items-start gap-2"><span class="text-rosegold-primary font-bold">✦</span><span>${b}</span></li>`).join('');
+
+      document.getElementById('modalWaBtn').href = `https://wa.me/558421328740?text=${encodeURIComponent(info.waText)}`;
+      document.getElementById('serviceModal').classList.remove('hidden');
+    }
+
+    function closeServiceModal() {
+      document.getElementById('serviceModal').classList.add('hidden');
+    }
+
+    // 4. Agendamento Rápido pelo WhatsApp
+    function sendWhatsAppBooking() {
+      const name = (document.getElementById('clientName').value || '').trim();
+      const service = document.getElementById('serviceSelect').value;
+      const day = document.getElementById('daySelect').value;
+      const shift = document.getElementById('shiftSelect').value;
+
+      const greeting = name ? `Olá Clínica Luana Cardoso! Meu nome é *${name}*.` : `Olá Clínica Luana Cardoso!`;
+      const message = `${greeting} Vim pelo site e gostaria de agendar:\n\n` +
+        `✨ *Procedimento:* ${service}\n` +
+        `📅 *Dia preferido:* ${day}\n` +
+        `⏰ *Turno:* ${shift}\n\n` +
+        `Aguardo confirmação de horário!`;
+
+      window.open(`https://wa.me/558421328740?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // 5. Copiar Endereço com Toast Visual (sem alert)
+    function copyClinicAddress() {
+      const addressText = 'R. Shalon, 14 - 1º andar, Conjunto - El Shaday, Extremoz - RN, 59575-000';
+      const tempInput = document.createElement('textarea');
+      tempInput.value = addressText;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Endereço copiado com sucesso!');
+      } catch (err) {
+        showToast('R. Shalon, 14 - Conjunto El Shaday, Extremoz - RN');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastNotice');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3200);
+    }
+
+    // 6. Tratamento Inteligente de Imagens Ausentes + Carregador Local
+    function handleMissingImage(imgEl, expectedFilename, label) {
+      if (imgEl.dataset.fallbackApplied === 'true') return;
+      imgEl.dataset.fallbackApplied = 'true';
+
+      const wrapper = document.createElement('div');
+      wrapper.className = 'photo-placeholder-frame';
+      wrapper.setAttribute('data-placeholder-for', expectedFilename);
+      wrapper.onclick = () => openPhotoLoaderModal();
+
+      wrapper.innerHTML = `
+        <div class="w-11 h-11 rounded-2xl flex items-center justify-center text-white mb-2.5 shadow-sm" style="background: linear-gradient(135deg, #B76E79, #7E57A6);">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        </div>
+        <p class="font-serif text-lg font-bold text-lilac-primary leading-tight">${label}</p>
+        <p class="text-[11px] text-plum-muted mt-1">Salve esta foto na pasta como:</p>
+        <code class="mt-1 px-2.5 py-0.5 rounded-full bg-white border border-rosegold-light text-rosebrand-primary font-mono text-[11px] font-semibold">${expectedFilename}</code>
+        <span class="mt-2 text-[11px] text-lilac-primary underline font-semibold">Ou clique aqui para pré-visualizar agora</span>
+      `;
+
+      imgEl.replaceWith(wrapper);
+    }
+
+    function openPhotoLoaderModal() {
+      document.getElementById('photoLoaderModal').classList.remove('hidden');
+    }
+
+    function closePhotoLoaderModal() {
+      document.getElementById('photoLoaderModal').classList.add('hidden');
+    }
+
+    function previewLocalPhoto(event, photoKey) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const dataUrl = e.target.result;
+
+        // Atualiza tags <img> existentes com data-photo-key
+        document.querySelectorAll(`img[data-photo-key="${photoKey}"]`).forEach(img => {
+          img.src = dataUrl;
+        });
+
+        // Substitui placeholders ativos correspondentes
+        document.querySelectorAll(`[data-placeholder-for="${photoKey}"]`).forEach(placeholder => {
+          const newImg = document.createElement('img');
+          newImg.src = dataUrl;
+          newImg.alt = photoKey;
+          newImg.dataset.photoKey = photoKey;
+          newImg.className = 'w-full h-full object-cover' + (photoKey === 'luana-cardoso.jpg' ? ' object-top' : '');
+          placeholder.replaceWith(newImg);
+        });
+
+        showToast(`Foto "${photoKey}" carregada na visualização!`);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Fechar modais ao clicar fora do card
+    window.addEventListener('click', (e) => {
+      const sModal = document.getElementById('serviceModal');
+      const pModal = document.getElementById('photoLoaderModal');
+      if (e.target === sModal) closeServiceModal();
+      if (e.target === pModal) closePhotoLoaderModal();
+    });
+  </script>
+</body>
+</html>
